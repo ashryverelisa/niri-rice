@@ -2,7 +2,7 @@
 
 OUTPUTS=$(niri msg outputs)
 
-if echo "$OUTPUTS" | grep -q "DP-1"; then
+if echo "$OUTPUTS" | grep -qF "(DP-1)"; then
     # Desktop Pc
     niri msg output DP-1 on
     niri msg output DP-1 mode 5120x1440@239.761

@@ -4,7 +4,8 @@ binds {
     
     // Core 
     Mod+Comma { spawn-sh "noctalia msg settings-toggle"; }
-    Alt+Tab { spawn-sh "noctalia msg window-switcher"; }
+    Alt+Tab { spawn-sh "noctalia msg window-switcher hold"; }
+    Alt+Shift+Tab { spawn-sh "noctalia msg window-switcher hold reverse"; }
     
     // Toggle for PiP Feature for Odyssey G9 49 Inch Monitor
     Mod+A                                hotkey-overlay-title="Toggle Picture-in-Picture Mode for Odyssey G9" { spawn "~/.config/scripts/pip-toggle.sh"; }
@@ -62,7 +63,7 @@ binds {
     XF86AudioMicMute                    allow-when-locked=true { spawn-sh "noctalia msg mic-mute"; }
     XF86AudioNext                       allow-when-locked=true { spawn-sh "noctalia msg media next"; }
     XF86AudioPrev                       allow-when-locked=true { spawn-sh "noctalia msg media previous"; }
-    XF86AudioPlay                       allow-when-locked=true { spawn-sh "noctalia msg media play"; }
+    XF86AudioPlay                       allow-when-locked=true { spawn-sh "noctalia msg media toggle"; }
     XF86AudioPause                      allow-when-locked=true { spawn-sh "noctalia msg media pause"; }
 
     // Brightness Controls
