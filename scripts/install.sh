@@ -94,7 +94,7 @@ System_Packages=(
 
 )
 
-Application_Packages=(C:\\Shine\\DataTable
+Application_Packages=(
   # container 
   docker
   docker-compose
@@ -137,6 +137,9 @@ Rice_Packages=(
   fastfetch
   cowsay
   cmatrix
+  
+  # explorer
+  luciole
 )
   
 Aur_Packages=(
